@@ -31,10 +31,10 @@ class Program
         // -------------------------
         List<Student> students = new List<Student>
         {
-            new Student(101, "Van", "BSIT", 79),
-            new Student(102, "Halen", "BSCS", 82),
-            new Student(103, "Jardiolen", "BSIT", 95),
-            new Student(104, "Janao", "BSCS", 85),
+            new Student(101, "John", "BSIT", 79),
+            new Student(102, "Kevin", "BSCS", 82),
+            new Student(103, "Alili", "BSIT", 95),
+            new Student(104, "Mohammad", "BSCS", 85),
             new Student(105, "Assignment2", "BSIT", 91)
         };
 
@@ -102,4 +102,5 @@ class Program
         double average = studentList.Average(s => s.Grade);
         Console.WriteLine($"\nAverage Grade: {average:F2}");
     }
+
 }
